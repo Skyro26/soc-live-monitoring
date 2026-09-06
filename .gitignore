@@ -1,0 +1,22 @@
+# Never commit raw samples or credentials
+*.exe
+*.dll
+*.bin
+*.zip
+*.7z
+*.pcap
+*.pcapng
+*.mem
+*.raw
+*.eml
+*.msg
+.env
+*credentials*
+*.key
+*.pem
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
