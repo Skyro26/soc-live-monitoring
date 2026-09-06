@@ -1,0 +1,2 @@
+alert_id,date,time_utc,rule_name,severity,source_ip,destination_ip,hostname,username,verdict,attack_technique,enrichment_summary,close_reason,time_to_close_min
+SOC101,2026-01-01,09:14,Suspicious Outbound Connection,Medium,10.0.0.55,203.0.113.10,WKST-014,j.doe,TP,T1071.001,VT 14/89 malicious; AbuseIPDB confidence 92,Beaconing to known C2 infrastructure confirmed by 60s interval in proxy logs,18
